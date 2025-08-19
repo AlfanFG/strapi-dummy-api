@@ -1,0 +1,1 @@
+# strapi-dummy-api
